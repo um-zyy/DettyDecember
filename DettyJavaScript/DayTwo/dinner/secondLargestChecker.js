@@ -1,7 +1,7 @@
 function secondLargestChecker( array) {
 let largest = array[0];
 let secondLargest =array[0];
-for(int index = 1; index < array.length; index++) {
+for(let index = 1; index < array.length; index++) {
     if( array[index] > largest) {
       secondLargest = largest;
       largest = array[index];
